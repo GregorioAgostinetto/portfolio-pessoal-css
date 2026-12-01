@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio pessoal de Gregório, estudante de Desenvolvimento de Sistemas.">
+    <title>Gregório | Desenvolvedor em formação</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="cabecalho" id="inicio">
+        <nav class="navegacao container" aria-label="Navegação principal">
+            <a class="logo" href="#inicio">GREGÓRIO<span>.DEV</span></a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="menu" id="menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div class="hero-conteudo">
+                <p class="etiqueta"><span class="ponto"></span> DESENVOLVEDOR EM FORMAÇÃO</p>
+                <h1>Olá, eu sou <span>Gregório.</span></h1>
+                <h2>Estudante de Desenvolvimento de Sistemas</h2>
+                <p class="hero-descricao">
+                    Gosto de tecnologia, programação e de transformar ideias em soluções.
+                    Este espaço reúne um pouco da minha trajetória e dos projetos que desenvolvo.
+                </p>
+                <div class="botoes">
+                    <a class="botao botao-principal" href="#projetos">Ver meus projetos</a>
+                    <a class="botao botao-secundario" href="https://github.com/GregorioAgostinetto" target="_blank" rel="noopener noreferrer">Meu GitHub ↗</a>
+                </div>
+            </div>
+            <div class="hero-visual" aria-label="Elemento decorativo de programação">
+                <div class="orb orb-um"></div>
+                <div class="orb orb-dois"></div>
+                <div class="codigo-card">
+                    <div class="janela-topo"><i></i><i></i><i></i><span>developer.js</span></div>
+                    <pre><code><span class="codigo-roxo">const</span> desenvolvedor = {
+  nome: <span class="codigo-verde">"Gregório"</span>,
+  foco: <span class="codigo-verde">"Desenvolvimento"</span>,
+  aprendendo: <span class="codigo-verde">"Sempre"</span>
+};
+
+<span class="codigo-azul">console</span>.log(desenvolvedor);</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao container" id="sobre">
+            <div class="titulo-secao">
+                <p class="sobretitulo">UM POUCO SOBRE MIM</p>
+                <h2>Conheça minha <span>trajetória</span></h2>
+            </div>
+            <div class="sobre-conteudo">
+                <p>
+                    Meu nome é Gregório e sou estudante do curso de Desenvolvimento de Sistemas.
+                    Tenho interesse pela área de tecnologia e venho aprendendo a criar aplicações,
+                    trabalhar com bancos de dados e desenvolver soluções por meio da programação.
+                </p>
+                <p>
+                    Durante meus estudos, tenho explorado diferentes linguagens e ferramentas,
+                    desenvolvendo projetos acadêmicos e pessoais para praticar lógica, organização
+                    de código e desenvolvimento web.
+                </p>
+                <p>
+                    Meu objetivo é continuar evoluindo, ampliar meus conhecimentos e conquistar
+                    oportunidades para aplicar na prática aquilo que venho aprendendo.
+                </p>
+            </div>
+        </section>
+
+        <section class="secao secao-alternativa" id="projetos">
+            <div class="container">
+                <div class="titulo-secao">
+                    <p class="sobretitulo">O QUE ESTOU CONSTRUINDO</p>
+                    <h2>Meus <span>projetos</span></h2>
+                    <p class="texto-intro">Alguns trabalhos e exercícios desenvolvidos durante meus estudos.</p>
+                </div>
+
+                <div class="grade-projetos">
+                    <article class="projeto-card projeto-destaque">
+                        <div class="projeto-imagem imagem-api"><span>API / DATABASE</span><strong>{ }</strong></div>
+                        <div class="projeto-info">
+                            <p class="projeto-tipo">BACK-END · BANCO DE DADOS</p>
+                            <h3>API de Catálogo de Jogos</h3>
+                            <p>API para cadastrar, listar, consultar e gerenciar jogos, utilizando Node.js, Express e MongoDB.</p>
+                            <div class="tags"><span>Node.js</span><span>Express</span><span>MongoDB</span></div>
+                            <a class="link-projeto" href="https://github.com/Gregorio14izi/api_mongodb" target="_blank" rel="noopener noreferrer">Ver repositório <span>↗</span></a>
+                        </div>
+                    </article>
+
+                    <article class="projeto-card">
+                        <div class="projeto-imagem imagem-python"><span>PYTHON</span><strong>✕</strong><strong class="simbolo-circulo">○</strong></div>
+                        <div class="projeto-info">
+                            <p class="projeto-tipo">LÓGICA DE PROGRAMAÇÃO</p>
+                            <h3>Jogo da Velha</h3>
+                            <p>Projeto para praticar lógica de programação, condições e interação entre dois jogadores.</p>
+                            <div class="tags"><span>Python</span><span>Lógica</span></div>
+                            <a class="link-projeto" href="https://github.com/GregorioAgostinetto" target="_blank" rel="noopener noreferrer">Ver GitHub <span>↗</span></a>
+                        </div>
+                    </article>
+
+                    <article class="projeto-card">
+                        <div class="projeto-imagem imagem-php"><span>PHP / POO</span><strong>&lt;/&gt;</strong></div>
+                        <div class="projeto-info">
+                            <p class="projeto-tipo">PROGRAMAÇÃO ORIENTADA A OBJETOS</p>
+                            <h3>Exercícios em PHP</h3>
+                            <p>Práticas com classes, objetos, métodos, encapsulamento e interfaces em PHP.</p>
+                            <div class="tags"><span>PHP</span><span>POO</span></div>
+                            <a class="link-projeto" href="https://github.com/GregorioAgostinetto" target="_blank" rel="noopener noreferrer">Ver GitHub <span>↗</span></a>
+                        </div>
+                    </article>
+                </div>
+                <p class="aviso-projetos">Observação: substitua ou complemente os projetos de exemplo com seus repositórios e trabalhos reais.</p>
+            </div>
+        </section>
+
+        <section class="secao container" id="habilidades">
+            <div class="titulo-secao">
+                <p class="sobretitulo">TECNOLOGIAS E FERRAMENTAS</p>
+                <h2>Minhas <span>habilidades</span></h2>
+            </div>
+            <div class="grade-habilidades">
+                <div class="habilidade"><span class="habilidade-icone">5</span><div><h3>HTML</h3><p>Estruturação de páginas web</p></div></div>
+                <div class="habilidade"><span class="habilidade-icone">#</span><div><h3>CSS</h3><p>Estilização e interfaces</p></div></div>
+                <div class="habilidade"><span class="habilidade-icone">PHP</span><div><h3>PHP</h3><p>Programação e back-end</p></div></div>
+                <div class="habilidade"><span class="habilidade-icone">Py</span><div><h3>Python</h3><p>Lógica de programação</p></div></div>
+                <div class="habilidade"><span class="habilidade-icone">JS</span><div><h3>JavaScript</h3><p>Fundamentos da linguagem</p></div></div>
+                <div class="habilidade"><span class="habilidade-icone">DB</span><div><h3>MongoDB</h3><p>Banco de dados NoSQL</p></div></div>
+                <div class="habilidade"><span class="habilidade-icone">Git</span><div><h3>Git e GitHub</h3><p>Versionamento de código</p></div></div>
+                <div class="habilidade"><span class="habilidade-icone">AI</span><div><h3>ChatGPT e Gemini</h3><p>Ferramentas de apoio</p></div></div>
+            </div>
+        </section>
+
+        <section class="secao secao-alternativa" id="interesses">
+            <div class="container interesses-layout">
+                <div class="titulo-secao">
+                    <p class="sobretitulo">FORA DO CÓDIGO</p>
+                    <h2>Meus <span>interesses</span></h2>
+                </div>
+                <div class="interesses-lista">
+                    <article class="interesse-card"><span>♫</span><div><h3>Música</h3><p>Interesse por diferentes estilos musicais e exploração de instrumentos.</p></div></article>
+                    <article class="interesse-card"><span>♪</span><div><h3>Instrumentos musicais</h3><p>Aprendizado musical e descoberta de novas possibilidades sonoras.</p></div></article>
+                    <article class="interesse-card"><span>⌘</span><div><h3>Tecnologia</h3><p>Curiosidade por programação, computadores e inovação.</p></div></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao container contato" id="contato">
+            <div class="titulo-secao">
+                <p class="sobretitulo">VAMOS CONVERSAR?</p>
+                <h2>Entre em <span>contato</span></h2>
+                <p class="texto-intro">Você pode conhecer meus projetos ou entrar em contato pelos links abaixo.</p>
+            </div>
+            <div class="contato-links">
+                <a class="botao botao-principal" href="https://github.com/GregorioAgostinetto" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a class="botao botao-secundario" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                <a class="botao botao-secundario" href="mailto:SEU-EMAIL@EXEMPLO.COM">Enviar e-mail ↗</a>
+            </div>
+            <p class="aviso-projetos">Troque o endereço de e-mail de exemplo pelo seu e adicione o link correto do seu LinkedIn.</p>
+        </section>
+
+        <section class="imprimir container">
+            <p>Quer guardar uma versão deste portfólio?</p>
+            <button class="botao botao-secundario" type="button" onclick="window.print()">Imprimir / Salvar em PDF</button>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape-conteudo">
+            <a class="logo" href="#inicio">GREGÓRIO<span>.DEV</span></a>
+            <p>Desenvolvido por Gregório · 2026</p>
+            <a href="#inicio">Voltar ao topo ↑</a>
+        </div>
+    </footer>
+
+    <script>
+        const botaoMenu = document.querySelector("#menu-toggle");
+        const menu = document.querySelector("#menu");
+
+        botaoMenu.addEventListener("click", () => {
+            const aberto = menu.classList.toggle("menu-aberto");
+            botaoMenu.setAttribute("aria-expanded", aberto);
+        });
+
+        document.querySelectorAll(".menu a").forEach((link) => {
+            link.addEventListener("click", () => {
+                menu.classList.remove("menu-aberto");
+                botaoMenu.setAttribute("aria-expanded", "false");
+            });
+        });
+    </script>
+</body>
+</html>
